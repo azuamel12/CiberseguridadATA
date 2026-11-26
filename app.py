@@ -1,4 +1,4 @@
 
 import math
 
-print(math, factortial(16))
+print(math, math.factorial(16))
